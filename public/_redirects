@@ -1,0 +1,4 @@
+/login /timeline 301
+/roads /timeline 301
+/admin /admin/index.html 200
+/gallery/submission/* /gallery/index.html 200
