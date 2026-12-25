@@ -18,6 +18,7 @@
     "serve": "node tools/static-server.mjs",
     "serve:local": "node tools/static-server.mjs 5192",
     "dev": "astro dev",
+    "build:sitemap": "node tools/build-sitemap.mjs",
     "build": "astro build",
     "start": "astro preview"
   },

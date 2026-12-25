@@ -1,4 +1,4 @@
-const SITE_URL = "https://letsfixindia.com";
+const SITE_URL = "https://letsfixindia.wedevit.in";
 const SITE_SHARE_TEXT = "LetsFixIndia — a sourced public record of India from 1947-2026, with detailed coverage from 2014 onward. Every entry has evidence attached.";
 
 const SHARE_ICONS = {

@@ -89,7 +89,7 @@ function updatePageMeta(route) {
     about: "/about",
   };
   const canonicalPath = route.page === "record" ? `/record/${encodeURIComponent(route.id || "")}` : canonicalPaths[route.page] || window.location.pathname;
-  const canonicalUrl = new URL(canonicalPath, "https://letsfixindia.com").href;
+  const canonicalUrl = new URL(canonicalPath, "https://letsfixindia.wedevit.in").href;
   document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonicalUrl);
   document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonicalUrl);
   const shouldIndex = route.page !== "not-found" && !route.gallerySubmit && !route.galleryStatus;

@@ -26,7 +26,7 @@ const evidenceLabel = missingCount
     : linkedCount
       ? `${linkedCount} linked source${linkedCount === 1 ? "" : "s"}`
       : "No source record";
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
+const canonicalUrl = new URL(Astro.url.pathname.replace(/\/?$/, "/"), Astro.site).href;
 const shareText = `${event.title} | LetsFixIndia`;
 const encodedUrl = encodeURIComponent(canonicalUrl);
 const encodedText = encodeURIComponent(shareText);
@@ -45,6 +45,13 @@ const shareTargets = {
     <meta name="viewport" content="width=device-width" />
     <title>{event.title} | LetsFixIndia</title>
     <meta name="description" content={event.summary} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={event.title} />
+    <meta property="og:description" content={event.summary} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={new URL("/assets/og-image-india.png", Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/assets/india-flag-icon.svg" />
   </head>
   <body data-route="record">
