@@ -46,7 +46,7 @@ The public Gallery requests short-lived signed upload parameters from `/api/gall
 
 Supported images are fingerprinted locally before upload. SHA-256 catches exact file repeats; the vendored MIT-licensed `blockhash-core` implementation produces a 256-bit perceptual hash for near-duplicate review. Exact and perceptual matches are review signals, never automatic publication, rejection, merge, or deletion decisions; another submitter may be adding independent provenance. A trusted moderation service should repeat the comparison against the complete pending and approved corpus before this becomes an authoritative global duplicate check.
 
-For local server work, copy `.env.example` to a gitignored `.env.local`. Add production values in Vercel Project Settings → Environment Variables. Never put an API secret in `gallery-config.json`, frontend JavaScript, or GitHub repository variables.
+For local server work, copy `.env.example` to a gitignored `.env.local`. Production values belong in the host's secret settings. Never put an API secret in `gallery-config.json`, frontend JavaScript, or GitHub repository variables.
 
 ## Verification
 
@@ -70,12 +70,12 @@ The audit prints exact pending and orphaned source IDs so research cleanup can b
 
 The former large legacy files were split behind local Git checkpoints. The rule remains behavioral preservation: move code and selectors without rewriting them, keep import/script order explicit, and browser-check affected routes. A lower line count by itself is not proof of a safe refactor; `gallery.js` remains one coherent feature module for that reason.
 
-## Cloud continuation — 15 October 2026
+## Cloud continuation — 25 December 2026
 
 This is the continuation point for a cloud coding session, not an enabled nightly job. No research API key is required for the static timeline, and no existing private API key should be reused. No scheduled researcher was activated in this update. Private notes, credentials, browser sessions and local research captures are intentionally excluded from Git.
 
 - Repository: `basithladdu/letsfixindia`, production branch `master`, live site `https://letsfixindia.wedevit.in`. Hosted as the Cloudflare Pages project `letsfixindia` since December 2026: run `npm run build`, then `wrangler pages deploy dist --project-name letsfixindia --branch main`. A push alone does not update the live site. The `/api` functions (gallery uploads and moderation) need a server and keys and do not run there.
-- Current ledger: **458 events, 1,427 sources, 255 explicit state/UT mappings**. The 15 October review adds eight records and updates four existing records. Read the latest entries in `AGENTLOG.md` and `CHANGELOG.md` before continuing. Preserve existing IDs, sources, routes and unrelated edits.
+- Current ledger: **486 events, 1,467 sources, 277 explicit state/UT mappings**. The 25 December review adds 28 records and updates four existing records. Read the latest entries in `AGENTLOG.md` and `CHANGELOG.md` before continuing. Preserve existing IDs, sources, routes and unrelated edits.
 - Authoritative data lives in `data/`; keep corresponding `public/data/` files byte-identical. Source fragments, scripts and styles also have `public/` mirrors. After mirroring, run `npm run compose:shell`; never hand-edit the generated `shell/app-markup.html` files.
 - Timeline UI: `scripts/app/01-core.js` defines nine broad reading topics, date grouping and session filter persistence. Original detailed categories remain unchanged. `02-timeline-and-charts.js` renders the full summaries, outcomes and citations. `routes/timeline-intro.html`, `routes/timeline-list.html` and `styles/10-archive-ui-polish.css` own the visible controls and card layout. Labels accompany colours; topic colour is not a guilt or evidence rating. Month ranges group by their latest named month, matching the existing date sorter. Saved filters are tab-session state, not cloud sync.
 - Research with live search and open the supporting pages. Record the actual event date separately from publication/retrieval dates. Keep police claims, litigant statements, reports, primary orders and measured service availability distinct. Never turn an announced hearing, notice, requested relief, scheduled commencement or order expiry into a completed outcome.

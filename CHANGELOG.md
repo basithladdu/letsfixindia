@@ -2,6 +2,21 @@
 
 All notable user-facing changes to the site.
 
+## 2026-12-25
+
+### New address
+
+- The site now lives at https://letsfixindia.wedevit.in on Cloudflare Pages. The old .com domain was not renewed. Canonical links, share images, share buttons, robots.txt and the sitemap all use the new address.
+- The sitemap now lists every record page (it listed 15 pages before). Record pages gained canonical and share tags. Run `npm run build:sitemap` after adding records.
+- Gallery uploads, link submissions and moderation relied on server functions and keys on the old host. They are paused, and the form now says so.
+- Removed the old host's analytics script, which no longer loaded.
+
+### Research
+
+- Added 28 records and 40 sources for 17 October to 21 December 2026, bringing the ledger to 486 events and 1,467 sources, with 277 state/UT mappings. Four earlier records received follow-ups. All earlier IDs, sources and mappings remain.
+- Every cited page was opened and read. Death tolls that differ between reports are described as differing. Allegations, police statements, court orders and findings are kept apart.
+- Not established: Delhi's final voter roll, the outcome of the Delhi shutdown contempt case, the final Chinakuri toll, the Manipur inquiry report and the December hearing in actor Imran Khan's case.
+
 ## 2026-10-15
 
 ### Research and follow-ups

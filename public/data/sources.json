@@ -1,4 +1,323 @@
 {
+  "bbcForeignersProtestBanDec2026": {
+    "title": "India bans foreigners and OCI holders from participating in anti-government protests",
+    "publisher": "BBC News",
+    "url": "https://www.bbc.com/news/articles/cm9ddyl099qpo",
+    "type": "News report; public article read directly",
+    "publishedOn": "2026-12-22",
+    "retrievedOn": "2026-12-25"
+  },
+  "dwIndiaEuFtaDec2026": {
+    "title": "European Union and India sign 'landmark' trade deal",
+    "publisher": "Deutsche Welle",
+    "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556",
+    "type": "Live news report with AFP, AP, ANI and Reuters; read directly",
+    "publishedOn": "2026-12-16",
+    "retrievedOn": "2026-12-25"
+  },
+  "hinduKhalidImamNoticeNov2026": {
+    "title": "Supreme Court issues notice on bail pleas by Umar Khalid, Sharjeel Imam in 2020 Delhi riots case",
+    "publisher": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/sharjeel-imam-umar-khalid-bail-supreme-court-notice-to-delhi-police-on-pleas-in-uapa-delhi-riots-case/article71741295.ece",
+    "type": "Court report; public article read directly",
+    "publishedOn": "2026-11-25",
+    "retrievedOn": "2026-12-25"
+  },
+  "lawbeatKhalidImamJan8Dec2026": {
+    "title": "Supreme Court Posts Fresh Pleas For Final Decision On January 8",
+    "publisher": "LawBeat",
+    "url": "https://lawbeat.in/amp/top-stories/umar-khalid-sharjeel-imam-bail-hearing-supreme-court-posts-fresh-pleas-for-final-decision-on-january-8-1661307",
+    "type": "Court report; read directly",
+    "publishedOn": "2026-12-16",
+    "retrievedOn": "2026-12-25"
+  },
+  "verdictumKhalidImamJan8Dec2026": {
+    "title": "Supreme Court To Hear Umar Khalid, Sharjeel Imam Bail Pleas On January 8; Says Larger Reference Can Be Decided Later",
+    "publisher": "Verdictum",
+    "url": "https://www.verdictum.in/supreme-court/umar-khalid-sharjeel-imam-bail-plea-on-january-8-larger-reference-can-decided-later-1627875",
+    "type": "Court report; read directly",
+    "publishedOn": "2026-12-16",
+    "retrievedOn": "2026-12-25"
+  },
+  "ajChhattisgarhAssemblyDec2026": {
+    "title": "Tribal protesters demanding land and jobs storm India state parliament",
+    "publisher": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament",
+    "type": "News report; read directly",
+    "publishedOn": "2026-12-16",
+    "retrievedOn": "2026-12-25"
+  },
+  "awaazChhattisgarhAssemblyDec2026": {
+    "title": "Tribal Protesters Storm Chhattisgarh Assembly, Vandalise CM's Chamber; Govt Forms 15-Member Panel",
+    "publisher": "The Indian Awaaz",
+    "url": "https://theindianawaaz.com/tribal-protesters-storm-chhattisgarh-assembly-vandalise-cms-chamber-govt-forms-15-member-panel/",
+    "type": "News report; read directly",
+    "retrievedOn": "2026-12-25"
+  },
+  "bbcIndiaUsTradeDec2026": {
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "publisher": "BBC News",
+    "url": "https://www.bbc.com/news/articles/cm62pex2d7q0o",
+    "type": "News report; read directly",
+    "publishedOn": "2026-12-15",
+    "retrievedOn": "2026-12-25"
+  },
+  "bbcChinakuriToll42Dec2026": {
+    "title": "Asansol mine blast: Toll rises to 42 as search for missing workers continues",
+    "publisher": "BBC News",
+    "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo",
+    "type": "News report; read directly",
+    "publishedOn": "2026-12-18",
+    "retrievedOn": "2026-12-25"
+  },
+  "wireChinakuriWarningsDec2026": {
+    "title": "Bengal Mine Blast: Warnings of Severe Methane Levels Were Repeatedly Ignored, Say Workers",
+    "publisher": "The Wire",
+    "url": "https://thewire.in/labour/asansol-kulti-bengal-mine-blast-methane-workers-warnings-death-toll",
+    "type": "Field report with worker accounts; read directly",
+    "publishedOn": "2026-12-16",
+    "retrievedOn": "2026-12-25"
+  },
+  "hinduGangaTreatyLapseDec2026": {
+    "title": "What next after lapse of Ganga Water Treaty? | Explained",
+    "publisher": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+    "type": "Explainer; public article read directly",
+    "publishedOn": "2026-12-12",
+    "retrievedOn": "2026-12-25"
+  },
+  "hinduDelimitationAssentDec2026": {
+    "title": "President Murmu gives assent to Bills for fresh delimitation to implement women's reservation law",
+    "publisher": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece/",
+    "type": "News report with PTI inputs; read directly",
+    "publishedOn": "2026-12-12",
+    "retrievedOn": "2026-12-25"
+  },
+  "weekDelimitationRajyaSabhaDec2026": {
+    "title": "Rajya Sabha passes landmark delimitation bills; 177 ayes to 65 noes",
+    "publisher": "The Week",
+    "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html",
+    "type": "Parliament report; read directly",
+    "publishedOn": "2026-12-03",
+    "retrievedOn": "2026-12-25"
+  },
+  "careers360ClatRetestDec2026": {
+    "title": "CLAT 2027 Aspirants Demand Retest: Will NLU Consortium Conduct CLAT 2027 Again?",
+    "publisher": "Careers360",
+    "url": "https://law.careers360.com/articles/will-clat-2027-be-conducted-again",
+    "type": "Education news report; read directly",
+    "publishedOn": "2026-12-19",
+    "retrievedOn": "2026-12-25"
+  },
+  "mastermindsClatDisputeDec2026": {
+    "title": "CLAT 2027 Result Controversy: AI Paper Claims, 37 Wrong Answers And Rank Shock Trigger Student Outrage",
+    "publisher": "Indian Masterminds",
+    "url": "https://indianmasterminds.com/news/judiciary/clat-2027-results-controversy-ai-allegations-259971/",
+    "type": "News report; read directly",
+    "publishedOn": "2026-12-21",
+    "retrievedOn": "2026-12-25"
+  },
+  "careers360ClatLeakClaimNov2026": {
+    "title": "CLAT 2027 Paper Leak Claim on Telegram and Consortium's Official Response",
+    "publisher": "Careers360",
+    "url": "https://law.careers360.com/articles/clat-2027-paper-leak-claim-on-telegram-and-consortiums-official-response",
+    "type": "Education news report; read directly",
+    "publishedOn": "2026-11-29",
+    "retrievedOn": "2026-12-25"
+  },
+  "orissapostHoochCountDec2026": {
+    "title": "150 killed in nine suspected hooch tragedies in 2026; Odisha worst-hit",
+    "publisher": "OrissaPost / PTI",
+    "url": "https://www.orissapost.com/?p=912035",
+    "type": "PTI count of official figures; read directly",
+    "publishedOn": "2026-12-09",
+    "retrievedOn": "2026-12-25"
+  },
+  "asianetBalasoreArrestsDec2026": {
+    "title": "Balasore Hooch Tragedy: 18 Arrested as Investigation Intensifies",
+    "publisher": "Asianet Newsable / ANI",
+    "url": "https://newsable.asianetnews.com/india/balasore-hooch-tragedy-18-arrested-as-investigation-intensifies-articleshow-twnxlhl",
+    "type": "News agency report; read directly",
+    "publishedOn": "2026-12-12",
+    "retrievedOn": "2026-12-25"
+  },
+  "ieSatnaBusCrashNov2026": {
+    "title": "Two cops, Anganwadi workers among 26 killed after stone-laden dumper crushes bus in Madhya Pradesh",
+    "publisher": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/two-cops-anganwadi-workers-among-26-killed-after-stone-laden-dumper-crushes-bus-in-madhya-pradesh-10985156/lite/",
+    "type": "News report; read directly",
+    "publishedOn": "2026-11-30",
+    "retrievedOn": "2026-12-25"
+  },
+  "indiatodayThiruparankundramNov2026": {
+    "title": "Deepathoon row: CRPF takes over security at Madurai hill after Supreme Court order",
+    "publisher": "India Today",
+    "url": "https://www.indiatoday.in/india/tamil-nadu/story/deepathoon-row-crpf-thirupparankundram-deployment-supreme-court-order-madurai-hill-security-ptag-3048852-2026-11-28",
+    "type": "News report with PTI inputs; read directly",
+    "publishedOn": "2026-11-28",
+    "retrievedOn": "2026-12-25"
+  },
+  "orissapostManipurLiquorNov2026": {
+    "title": "Manipur liquor tragedy: Death toll rises to 17, around 230 undergoing treatment",
+    "publisher": "OrissaPost",
+    "url": "https://www.orissapost.com/?p=908658",
+    "type": "News report quoting officials; read directly",
+    "publishedOn": "2026-11-22",
+    "retrievedOn": "2026-12-25"
+  },
+  "ajManipurLiquorNov2026": {
+    "title": "Illicit alcohol kills 11, poisons 180 in northeast India's Manipur state",
+    "publisher": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/21/suspected-toxic-alcohol-kills-at-least-11-people-in-northeast-india",
+    "type": "News report with AFP; read directly",
+    "publishedOn": "2026-11-21",
+    "retrievedOn": "2026-12-25"
+  },
+  "scrollPoliceComplaintsClosedNov2026": {
+    "title": "CEC protests: Police says sexual assault case against officers by women journalists closed",
+    "publisher": "Scroll",
+    "url": "https://scroll.in/latest/1097151/cec-protests-delhi-police-says-sexual-assault-case-against-officers-by-women-journalists-closed",
+    "type": "News report citing Bar and Bench; read directly",
+    "publishedOn": "2026-11-18",
+    "retrievedOn": "2026-12-25"
+  },
+  "hinduNeetChargesNov2026": {
+    "title": "Delhi court orders framing of charges against 14 accused in NEET-UG paper leak case",
+    "publisher": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/neet-paper-leak-case-delhi-court-orders-framing-of-charges-against-14-accused/article71714866.ece",
+    "type": "Court report; public article read directly",
+    "publishedOn": "2026-11-18",
+    "retrievedOn": "2026-12-25"
+  },
+  "maktoobKeralaSahyogNov2026": {
+    "title": "Kerala govt removed 15,627 social media posts via Union's Sahyog portal, contradicting CM Satheesan's denial",
+    "publisher": "Maktoob Media",
+    "url": "https://maktoobmedia.com/post?id=116967&slug=kerala-govt-removed-15627-social-media-posts-via-unions-sahyog-portal-contradicting-cm-satheesans-denial",
+    "type": "News report on Assembly replies; read directly",
+    "publishedOn": "2026-11-18",
+    "retrievedOn": "2026-12-25"
+  },
+  "maktoobFakeCourtOrdersNov2026": {
+    "title": "Govt blocked 129 websites on fake High Court orders: Rajasthan, Allahabad courts say orders never existed, Reuters finds",
+    "publisher": "Maktoob Media",
+    "url": "https://maktoobmedia.com/post?id=116918&slug=govt-blocked-129-websites-on-fake-high-court-orders-rajasthan-allahabad-courts-say-orders-never-existed-reuters-finds",
+    "type": "Report of a Reuters investigation; read directly",
+    "publishedOn": "2026-11-12",
+    "retrievedOn": "2026-12-25"
+  },
+  "wireDoleyNsaQuashedNov2026": {
+    "title": "Gauhati HC Quashes Pranab Doley's NSA Detention After 117 Days of Jail",
+    "publisher": "The Wire",
+    "url": "https://thewire.in/law/gauhati-high-court-pranab-doley-nsa-detention-quashed-hyatt-hotel",
+    "type": "Court report quoting defence lawyer; read directly",
+    "publishedOn": "2026-11-06",
+    "retrievedOn": "2026-12-25"
+  },
+  "scrollDoubleHoaxNov2026": {
+    "title": "Digital rights groups got takedown notices from RSS, Delhi Police. They turned out to be fake",
+    "publisher": "Scroll",
+    "url": "https://scroll.in/article/1096912/double-hoax-takedown-notices-from-rss-delhi-police-to-digital-rights-groups-turn-out-to-be-fake",
+    "type": "Investigation; read directly",
+    "publishedOn": "2026-11-06",
+    "retrievedOn": "2026-12-25"
+  },
+  "maktoobXImpostorNov2026": {
+    "title": "Takedown notices to IFF, SFLC came from an impostor, not Delhi Police, X tells High Court",
+    "publisher": "Maktoob Media",
+    "url": "https://maktoobmedia.com/post?id=116879&slug=takedown-notices-to-iff-sflc-came-from-an-impostor-not-delhi-police-x-tells-high-court",
+    "type": "Court report citing Bar and Bench; read directly",
+    "publishedOn": "2026-11-06",
+    "retrievedOn": "2026-12-25"
+  },
+  "ndtvChawriBazarCollapseNov2026": {
+    "title": "Death Count In Delhi Building Collapse Rises To 6, All Victims Identified",
+    "publisher": "NDTV / ANI",
+    "url": "https://www.ndtv.com/india-news/old-delhi-building-collapse-news-death-count-in-delhi-building-collapse-rises-to-6-all-victims-identified-12297612",
+    "type": "News agency report; read directly",
+    "publishedOn": "2026-11-07",
+    "retrievedOn": "2026-12-25"
+  },
+  "lawbeatImranKhanNov2026": {
+    "title": "Imran Khan Apologizes For Joining SIR Protest, Undertakes Not To Join Future Protests; Bombay HC Extends Stay On 'Leave India' Notice",
+    "publisher": "LawBeat",
+    "url": "https://lawbeat.in/amp/news-updates/imran-khan-apologizes-for-joining-sir-protest-undertakes-not-to-join-future-protests-bombay-hc-extends-stay-on-leave-india-notice-1648399",
+    "type": "Court report; read directly",
+    "publishedOn": "2026-11-02",
+    "retrievedOn": "2026-12-25"
+  },
+  "scrollDhubriEvictionNov2026": {
+    "title": "Assam: Over 4,000 evicted after homes of 640 Bengali Muslim families demolished in Dhubri",
+    "publisher": "Scroll",
+    "url": "https://scroll.in/latest/1096794/assam-over-4000-evicted-after-homes-of-640-bengali-muslim-families-demolished-in-dhubri",
+    "type": "Field report quoting officials and residents; read directly",
+    "publishedOn": "2026-11-01",
+    "retrievedOn": "2026-12-25"
+  },
+  "hansDelhiSirCourtOct2026": {
+    "title": "Did EC apply its mind during Delhi SIR deletions? asks SC",
+    "publisher": "The Hans India",
+    "url": "https://www.thehansindia.com/news/cities/new-delhi/did-ec-apply-its-mind-during-delhi-sir-deletions-asks-sc-1136916",
+    "type": "Court report; read directly",
+    "publishedOn": "2026-10-29",
+    "retrievedOn": "2026-12-25"
+  },
+  "bbcBilkisBailNov2026": {
+    "title": "Bilkis Bano: Gujarat riots gang-rape survivor 'heartbroken' after Supreme Court bail for two convicts",
+    "publisher": "BBC News",
+    "url": "https://www.bbc.com/news/articles/cr868wd2qg18o",
+    "type": "News report; read directly",
+    "publishedOn": "2026-11-17",
+    "retrievedOn": "2026-12-25"
+  },
+  "wireBengalCreatorsNov2026": {
+    "title": "Three Bengal Content Creators Critical of BJP Government Face Police Action, One Still in Custody",
+    "publisher": "The Wire",
+    "url": "https://thewire.in/rights/three-bengal-content-creators-critical-of-bjp-government-face-police-action-one-still-in-custody",
+    "type": "News report; read directly",
+    "publishedOn": "2026-11-07",
+    "retrievedOn": "2026-12-25"
+  },
+  "hansDasRankaReleaseOct2026": {
+    "title": "Jantar Mantar protest: Saurav Das, Ranka, Ajinkya Shinde summoned by Delhi Police",
+    "publisher": "The Hans India",
+    "url": "https://www.thehansindia.com/news/national/jantar-mantar-protest-saurav-das-ranka-ajinkya-shinde-summoned-by-delhi-police-1134532",
+    "type": "News report; read directly",
+    "publishedOn": "2026-10-22",
+    "retrievedOn": "2026-12-25"
+  },
+  "weekDasRankaSummonsOct2026": {
+    "title": "Jantar Mantar protest: Delhi Police issues summons to CJP's Saurav Das and Ashutosh Ranka",
+    "publisher": "The Week",
+    "url": "https://www.theweek.in/news/india/2026/10/22/jantar-mantar-protest-delhi-police-issues-summons-to-cjps-saurav-das-and-ashutosh-ranka.html",
+    "type": "News report; read directly",
+    "publishedOn": "2026-10-22",
+    "retrievedOn": "2026-12-25"
+  },
+  "hinduKolkataStampedeOct2026": {
+    "title": "Death toll rises to 19 in Kolkata Durga Puja stampede; CM issues crowd management directives",
+    "publisher": "The Hindu",
+    "url": "https://www.thehindu.com/news/cities/kolkata/kolkata-durga-puja-stampede-toll-rises-to-19-sitting-hc-judge-to-probe-incident/article71598984.ece",
+    "type": "News report; public article read directly",
+    "publishedOn": "2026-10-18",
+    "retrievedOn": "2026-12-25"
+  },
+  "hinduWomensMarchOct2026": {
+    "title": "Women's groups march to Delhi Police headquarters, demand action over alleged sexual assaults on anti-CEC protesters",
+    "publisher": "The Hindu",
+    "url": "https://www.thehindu.com/news/cities/Delhi/womens-groups-march-to-delhi-police-headquarters-sexual-assaults-on-anti-cec-protesters/article71595744.ece",
+    "type": "News report; public article read directly",
+    "publishedOn": "2026-10-17",
+    "retrievedOn": "2026-12-25"
+  },
+  "lawbeatContemptApologyOct2026": {
+    "title": "Apology In Contempt Affidavits Is Settled Practice, Not Admission: SG Tushar Mehta Tells Supreme Court; MHA Clarifies",
+    "publisher": "LawBeat",
+    "url": "https://lawbeat.in/amp/top-stories/apology-in-contempt-affidavits-is-settled-practice-not-admission-sg-tushar-mehta-tells-supreme-court-mha-clarifies-1642321",
+    "type": "Court report; read directly",
+    "publishedOn": "2026-10-15",
+    "retrievedOn": "2026-12-25"
+  },
   "mcDelhiShutdownAffidavitOctober15_2026": {
     "title": "Centre defends 10 October internet shutdown in Supreme Court counter-affidavit",
     "publisher": "Moneycontrol",

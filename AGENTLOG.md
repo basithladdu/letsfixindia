@@ -1,5 +1,13 @@
 # Agent Log - LetsFixIndia
 
+## Session 284 - New address and research to 21 December 2026
+
+- Moved every letsfixindia.com reference to letsfixindia.wedevit.in and deployed the static build to the Cloudflare Pages project `letsfixindia`. The custom domain was already attached; no DNS record was changed.
+- Added 28 events, 40 sources and 22 mappings (486 / 1,467 / 277). New JSON was inserted ahead of the existing entries so old text is untouched except four follow-ups.
+- Sites that refused automated reading were not used as sources. Leads from Wikipedia and monthly round-ups were traced to a report before use; a 50-death figure for the Chinakuri mine was rejected because news reports supported 42.
+- Lockfile: `npm ci` failed because package-lock.json still listed unused Next.js packages; `npm install --ignore-scripts` removed them.
+- Gaps: see the 25 December changelog entry.
+
 ## Session 283 - 15 October research, readable timeline and cloud handoff
 
 - Synced clean `master` at `641aefe` with `origin/master`; fast-forward pull reported no changes. The working path `D:\CODE\modi-era-record` is a junction to `F:\CODE\modi-era-record`; both resolve to this same checkout. No unrelated files, state-government histories, profiles, indicators, gallery data, API credentials or deployment settings were changed.

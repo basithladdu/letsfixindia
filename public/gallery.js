@@ -637,6 +637,8 @@
     if (retry) retry.hidden = false;
   }
 
+  const INTAKE_PAUSED_MESSAGE = "Uploads and link submissions are paused while the gallery moves to new hosting. Nothing was sent or published. Please use the Contact page to share your material.";
+
   async function uploadToCloudinary(file, guard) {
     const signatureResponse = await fetch("/api/gallery-signature", {
       method: "POST",
@@ -650,7 +652,7 @@
     let signature;
     try { signature = await signatureResponse.json(); } catch { signature = {}; }
     if (!signatureResponse.ok || !signature.signature || !signature.timestamp || !signature.apiKey || !signature.cloudName || !signature.assetFolder || !signature.publicId || !signature.resourceType || !signature.allowedFormats) {
-      throw new Error(signature.error || "The secure upload service is not configured.");
+      throw new Error(signature.error || INTAKE_PAUSED_MESSAGE);
     }
 
     return new Promise((resolve, reject) => {
@@ -713,7 +715,7 @@
     });
     const result = await response.json().catch(() => ({}));
     if (!response.ok || !result.reference || !result.recoveryPhrase || !result.statusPath) {
-      const error = new Error(result.error || "The editor queue did not accept the submission.");
+      const error = new Error(result.error || INTAKE_PAUSED_MESSAGE);
       error.status = response.status;
       throw error;
     }
