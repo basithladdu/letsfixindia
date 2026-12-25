@@ -35,7 +35,7 @@
     "status": "Bail pleas pending",
     "severity": "High",
     "summary": "On 25 November the Supreme Court issued notice on new bail pleas by Umar Khalid and Sharjeel Imam in the 2020 Delhi riots larger conspiracy case. On 16 December a bench of Justices MM Sundresh, PB Varale and NK Singh listed the pleas for 8 January 2027 and said it would decide them before the wider legal question on bail under the Unlawful Activities (Prevention) Act.",
-    "outcome": "The court did not take up the request for interim bail, so both remained in custody. Senior advocate Kapil Sibal told the court that Khalid had spent six years in custody without charges being framed. The Delhi High Court had rejected their appeals in September. One outlet reported 11 January as the date; the two legal reports read for this entry give 8 January. This is a hearing date, not a decision on bail or guilt.",
+    "outcome": "The court did not take up the request for interim bail, so both remained in custody. Senior advocate Kapil Sibal told the court that Khalid had spent six years in custody without charges being framed. The Delhi High Court had rejected their appeals in September. This is a hearing date, not a decision on bail or guilt.",
     "sources": ["hinduKhalidImamNoticeNov2026", "lawbeatKhalidImamJan8Dec2026", "verdictumKhalidImamJan8Dec2026"]
   },
   {
@@ -210,7 +210,7 @@
   {
     "id": "fake-high-court-orders-website-blocks-2026",
     "year": 2026,
-    "date": "6–11 November 2026",
+    "date": "November 2026",
     "title": "129 websites blocked on forged High Court orders, investigation finds",
     "category": "Digital rights and free expression",
     "actors": ["Department of Telecommunications", "Rajasthan High Court", "Allahabad High Court"],
@@ -334,7 +334,7 @@
     "status": "Release reported; inquiry continuing",
     "severity": "Medium",
     "summary": "The Hans India reported that Cockroach Janta Party leaders Saurav Das and Ashutosh Ranka were released on Wednesday 21 October after about a week in judicial custody. They gave written undertakings to keep the peace and not call protests at Jantar Mantar while it is not a designated protest site, with personal and surety bonds of Rs 50,000 each.",
-    "outcome": "Delhi Police had asked to extend custody by three days. The next day the Crime Branch called Das, Ranka and Ajinkya Shinde for questioning over the 13 October entry into Jantar Mantar. The bonds run until that inquiry ends. No conviction is reported.",
+    "outcome": "Delhi Police had asked for longer custody. The Week gave the release day as Thursday rather than Wednesday. On 22 October the Crime Branch called Das, Ranka and Ajinkya Shinde for questioning over the 13 October entry into Jantar Mantar. The bonds run until that inquiry ends. No conviction is reported.",
     "sources": ["hansDasRankaReleaseOct2026", "weekDasRankaSummonsOct2026"]
   },
   {
